@@ -39,3 +39,11 @@
 7) Characters cannot be inputted while gameplay is ongoing.
 
 8) Added extra sound effects in the before the splash screen and when the player loses.
+
+9) Changed the character of food to “♥♥”
+
+10) Changed the character of obstacles to “▒”
+
+11) No other user input allowed other than the arrow keys
+
+12) Changed the boundaries of the game so that the Score will not be obstructed by snake, food or obstacle.
